@@ -1,12 +1,131 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dylan | Mis 18</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dylan | Mis 18</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#090909;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url("foto.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:55px;
+color:#FFD700;
+}
+
+.hero p{
+font-size:20px;
+margin-top:15px;
+}
+
+.boton{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#FFD700;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.3s;
+}
+
+.boton:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+.card{
+max-width:700px;
+margin:auto;
+background:#171717;
+padding:25px;
+border-radius:20px;
+border:1px solid #FFD700;
+box-shadow:0 0 25px rgba(255,215,0,.2);
+}
+
+#contador{
+font-size:40px;
+font-weight:bold;
+color:#FFD700;
+margin-top:20px;
+}
+</style>
+
 </head>
+
 <body>
-  <h1>🎉 Dylan | Mis 18 Años</h1>
-  <p>La invitación premium está en construcción...</p>
-</body>
-</html>
+
+<div class="hero">
+
+<div>
+
+<h1>Dylan</h1>
+
+<p>Mis 18 años</p>
+
+<a class="boton" href="#contador">
+Ver invitación
+</a>
+
+</div>
+
+</div>
+
+<section>
+
+<div class="card">
+
+<h2>⏳ Cuenta regresiva</h2>
+
+<div id="contador"></div>
+
+</div>
+
+</section>
+
+<script>
+
+const fecha=new Date("July 25, 2026 21:00:00").getTime();
+
+setInterval(()=>{
+
+const ahora=new Date().getTime();
+
+const distancia=fecha-ahora;
+
+const dias=Math.floor(distancia/(1000*60*60*24));
+
+const horas=Math.floor((distancia%(1000*60*60*24))/(1000*60*60));
+
+const minutos=Math.floor((distancia%(1000*60*60))/(1000*60));
+
+const segundos=Math.floor((distancia%(1000
